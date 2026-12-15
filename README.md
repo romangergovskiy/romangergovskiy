@@ -23,7 +23,7 @@ I build backend services in Go, with a focus on API design, data consistency, an
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=romangergovskiy&theme=github-compact&hide_border=true&area=true&custom_title=Contribution%20activity" alt="GitHub contribution activity graph" width="100%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=romangergovskiy&theme=github_dark" alt="GitHub profile summary and contribution graph" width="100%">
 </p>
 
 <p align="center">
