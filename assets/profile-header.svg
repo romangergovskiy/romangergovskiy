@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101820"/><stop offset="1" stop-color="#17242D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#73E0C1"/><stop offset="1" stop-color="#5BA9E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect x="0" y="0" width="8" height="300" rx="4" fill="url(#accent)"/>
+  <path d="M715 0v300M715 150h105m0 0v-72m0 72v72m0-144h90m-90 144h90m0-144h84m-84 144h84" stroke="#30414C" stroke-width="2"/>
+  <circle cx="715" cy="150" r="6" fill="#73E0C1"/>
+  <rect x="838" y="48" width="164" height="48" rx="10" fill="#1C2C36" stroke="#3B5962"/>
+  <rect x="838" y="126" width="164" height="48" rx="10" fill="#1C2C36" stroke="#3B5962"/>
+  <rect x="838" y="204" width="164" height="48" rx="10" fill="#1C2C36" stroke="#3B5962"/>
+  <text x="858" y="78" fill="#DCE8EB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">HTTP APIs</text>
+  <text x="858" y="156" fill="#DCE8EB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Transactions</text>
+  <text x="858" y="234" fill="#DCE8EB" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600">Kubernetes</text>
+  <path d="M1002 72h44v78h-44m0 0h44v78h-44" stroke="url(#accent)" stroke-width="2"/>
+  <circle cx="1046" cy="72" r="4" fill="#73E0C1"/><circle cx="1046" cy="150" r="4" fill="#73E0C1"/><circle cx="1046" cy="228" r="4" fill="#73E0C1"/>
+  <ellipse cx="1104" cy="125" rx="35" ry="12" fill="#20343D" stroke="#5BA9E8" stroke-width="2"/>
+  <path d="M1069 125v47c0 7 16 13 35 13s35-6 35-13v-47M1069 149c0 7 16 13 35 13s35-6 35-13" stroke="#5BA9E8" stroke-width="2"/>
+  <text x="58" y="101" fill="#F0F5F6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="37" font-weight="700" letter-spacing=".4">ROMAN GERGOVSKIY</text>
+  <text x="60" y="146" fill="#73E0C1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="2">GO BACKEND ENGINEER</text>
+  <path d="M60 177h68" stroke="#52717C" stroke-width="2"/>
+  <text x="60" y="213" fill="#AEBFC5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Reliable services · transactional systems · Kubernetes</text>
+</svg>
