@@ -27,7 +27,7 @@ I build backend services in Go, with a focus on API design, data consistency, an
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=romangergovskiy&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" height="165">
+  <img src="https://github-readme-stats.vercel.app/api?username=romangergovskiy&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub contribution and repository statistics" height="165">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=romangergovskiy&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Languages used in public repositories" height="165">
 </p>
 
