@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:1F6FEB&height=190&section=header&text=Roman%20Gergovskiy&fontSize=42&fontColor=F0F6FC&animation=fadeIn&fontAlignY=35&desc=Backend%20%7C%20Go&descSize=18&descAlignY=58" alt="Roman Gergovskiy — Backend | Go" />
 </p>
 
-<h3 align="center">Привет! Я Роман 👋</h3>
+<h3 align="center">tg: @rmgrgvskiy</h3>
 
 <p align="center">
   Разрабатываю backend-сервисы на Go. Работаю с PostgreSQL и Docker, изучаю Kubernetes и проектирование надёжных систем.
