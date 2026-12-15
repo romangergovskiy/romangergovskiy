@@ -1,23 +1,25 @@
-# Go Backend Developer
+<p align="center">
+  <img src="assets/profile-header.svg" alt="Roman Gergovskiy — Go Backend Engineer focused on reliable services, transactional systems, and Kubernetes" width="100%">
+</p>
 
-**Roman Gergovskiy** · Go · PostgreSQL · Docker · Kubernetes
+## About
 
-I build backend services in Go. My current focus is reliable API behavior, transactional data workflows, and Kubernetes automation.
+I build backend services in Go, with a focus on API design, data consistency, and operational reliability. I enjoy working across the service lifecycle, from PostgreSQL schema design to deployment and observability.
 
-## Selected projects
+## Selected work
 
-### [PayCore](https://github.com/romangergovskiy/paycore)
-A modular payment-backend demo built with Go and PostgreSQL. It includes a double-entry ledger, account transfers, idempotency, transactional outbox/inbox, and merchant onboarding with TEST API keys. Funds are virtual. The project is not production payment infrastructure.
+| Project | What it demonstrates |
+| --- | --- |
+| [PayCore](https://github.com/romangergovskiy/paycore) | Go and PostgreSQL payment-backend demo with a double-entry ledger, transfers, idempotency, and transactional messaging. Uses virtual funds and is not production payment infrastructure. |
+| [Preview Operator](https://github.com/romangergovskiy/KubernetesRSH) | Go Kubernetes operator that reconciles preview environments, with status conditions, finalization, metrics, and controller tests. |
 
-### [Preview Operator](https://github.com/romangergovskiy/KubernetesRSH)
-A Go Kubernetes operator that creates a Deployment and ClusterIP Service for each `PreviewEnvironment`. The controller reconciles resources idempotently and includes status conditions, a finalizer, metrics, and controller tests.
+## Technical focus
 
-## Tools
-
-Go · PostgreSQL · Docker · Kubernetes · Linux · Git
+**Backend** · Go, REST APIs, PostgreSQL, SQL, distributed transactions  
+**Infrastructure** · Docker, Kubernetes, Linux, Git, CI
 
 ## Contact
 
-Open to Go backend opportunities and engineering collaboration.
+Open to Go backend roles and engineering collaboration.
 
 [Telegram](https://t.me/rmgrgvskiy) · [GitHub](https://github.com/romangergovskiy)
