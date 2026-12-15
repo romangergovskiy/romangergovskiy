@@ -6,7 +6,7 @@
 <h3 align="center">tg: @rmgrgvskiy</h3>
 
 <p align="center">
-  Разрабатываю backend-сервисы на Go. Работаю с PostgreSQL и Docker, изучаю Kubernetes и проектирование надёжных систем.
+  Разрабатываю backend-сервисы на Go. Работаю с PostgreSQL и Docker, Kubernetes, занимаюсь проектированием систем.
 </p>
 
 <p align="center">
